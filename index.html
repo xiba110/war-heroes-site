@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>战火英雄 · 前线突围 — 打开浏览器就能玩的射击小游戏</title>
+  <meta name="description" content="战火英雄 · 前线突围：一款打开浏览器就能玩的横版射击小游戏。四种兵种、十波进攻、每轮三选一战地强化。">
+  <meta name="theme-color" content="#0a1012">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#terminal">跳到游戏</a>
+
+  <!-- 顶部导航 -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="战火英雄 · 回到页面顶部">
+        <span class="logo-mark" aria-hidden="true"><span>✦</span></span>
+        <span class="brand-text">
+          <span class="brand-name">战火英雄</span>
+          <span class="brand-sub">FRONTLINE COMMAND</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#terminal">作战终端</a>
+        <a href="#brief">任务简报</a>
+        <a href="#classes">兵种档案</a>
+        <a href="#manual">操作指南</a>
+      </nav>
+      <a class="btn btn-primary btn-sm header-cta" href="#terminal" data-enter-game>开始作战 <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 首屏 -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            特别行动 · 第七战区 <em>SECTOR 07</em>
+          </p>
+          <h1 class="hero-title" id="hero-title">把<span class="gold">战场</span>，<br>装进浏览器。</h1>
+          <p class="hero-game-title">战火英雄 <span class="dot">·</span> 前线突围 <em>HEROES OF THE FRONTLINE</em></p>
+          <p class="hero-desc">敌军已突破东侧防线。选好兵种，部署出击，撑过十轮进攻——<br><strong>孤军深入，活着回来。</strong></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#terminal" data-enter-game>立即开战 <span class="arrow" aria-hidden="true">↓</span></a>
+            <a class="btn btn-ghost btn-lg" href="#manual">查看操作指南</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><strong>04</strong><span>可选兵种</span></div>
+            <div class="stat"><strong>10</strong><span>敌军波次</span></div>
+            <div class="stat"><strong>03</strong><span>战地强化</span></div>
+          </div>
+        </div>
+
+        <aside class="mission-card" aria-label="当前任务">
+          <p class="mission-label"><span>当前任务</span> OPERATION</p>
+          <h2>最后一道防线</h2>
+          <p class="mission-text">击退不断来袭的敌军，撑过十轮进攻。每轮结束后，可选择一项战地强化。</p>
+          <div class="mission-foot">
+            <span class="status"><i aria-hidden="true"></i>等待部署</span>
+            <span class="coord" aria-hidden="true">38°14′N · 42°08′E</span>
+          </div>
+        </aside>
+      </div>
+
+      <a class="scroll-cue" href="#terminal" aria-label="向下滚动到作战终端">
+        <span>SCROLL TO DEPLOY</span><i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- 01 作战终端：把游戏放进 iframe -->
+    <section class="section terminal-section" id="terminal" aria-labelledby="terminal-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-title-group">
+            <span class="section-index">01</span>
+            <h2 class="section-title" id="terminal-title">作战终端 <small>OPERATION TERMINAL</small></h2>
+          </div>
+          <div class="terminal-actions">
+            <button class="tool-btn" id="fullscreenBtn" type="button" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+              <span class="tool-label">全屏作战</span>
+            </button>
+            <a class="tool-btn" href="game/index.html" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              新窗口打开
+            </a>
+          </div>
+        </div>
+
+        <div class="terminal-window reveal">
+          <div class="terminal-bar">
+            <span class="live"><i aria-hidden="true"></i>LIVE FEED</span>
+            <span class="terminal-sector">SECTOR 07 <span>—</span> EASTERN RIDGE</span>
+            <span class="terminal-tech">CANVAS · 1280 × 720</span>
+          </div>
+          <div class="game-frame">
+            <iframe id="gameFrame" src="game/index.html" title="战火英雄 · 前线突围 小游戏" allow="fullscreen" allowfullscreen></iframe>
+          </div>
+          <span class="corner corner-tl" aria-hidden="true"></span>
+          <span class="corner corner-tr" aria-hidden="true"></span>
+          <span class="corner corner-bl" aria-hidden="true"></span>
+          <span class="corner corner-br" aria-hidden="true"></span>
+        </div>
+
+        <p class="terminal-hint">
+          在战场里点击 <b>「进入战场」</b> 选择兵种，再点 <b>「部署出击」</b>。<span class="hint-keyboard">键盘操作前先点一下游戏画面；也可以按 <kbd>Enter</kbd> 打开兵种选择。</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 02 任务简报 -->
+    <section class="section" id="brief" aria-labelledby="brief-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-title-group">
+            <span class="section-index">02</span>
+            <h2 class="section-title" id="brief-title">任务简报 <small>MISSION BRIEFING</small></h2>
+          </div>
+          <span class="section-aside">OPERATION // LAST LINE</span>
+        </div>
+
+        <div class="brief-layout">
+          <article class="brief-lead reveal">
+            <p class="tag">当前任务 / OPERATION</p>
+            <h3>最后一道防线</h3>
+            <p class="brief-story">敌军已突破东侧防线，正从两侧不断涌来。你只有一个人、一把枪，和十轮进攻之间的喘息时间。</p>
+            <ul class="brief-facts">
+              <li><span>目标</span><p>击退十轮敌军，活到最后</p></li>
+              <li><span>补给</span><p>每轮结束，三选一战地强化</p></li>
+              <li><span>结局</span><p>生命归零则行动结束</p></li>
+            </ul>
+          </article>
+
+          <ol class="brief-steps">
+            <li class="reveal">
+              <span class="step-no" aria-hidden="true">01</span>
+              <div><h4>选择兵种</h4><p>突击、狙击、重装、医疗，四种兵种，四种打法。</p></div>
+            </li>
+            <li class="reveal">
+              <span class="step-no" aria-hidden="true">02</span>
+              <div><h4>部署出击</h4><p>在作战终端里点击「进入战场」，挑好兵种后点击「部署出击」。</p></div>
+            </li>
+            <li class="reveal">
+              <span class="step-no" aria-hidden="true">03</span>
+              <div><h4>坚守十轮</h4><p>清掉每一波敌军，用三选一强化补强自己，撑过全部十轮进攻。</p></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 兵种档案 -->
+    <section class="section classes-section" id="classes" aria-labelledby="classes-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-title-group">
+            <span class="section-index">03</span>
+            <h2 class="section-title" id="classes-title">兵种档案 <small>CLASS ARCHIVE</small></h2>
+          </div>
+          <span class="section-aside">04 SPECIALISTS / 04 PLAYSTYLES</span>
+        </div>
+
+        <div class="classes-grid">
+          <article class="class-card reveal" style="--accent:#b9a879">
+            <div class="class-top">
+              <span class="class-icon" aria-hidden="true">🪖</span>
+              <span class="class-code">CLASS · 01</span>
+            </div>
+            <h3 class="class-name">突击兵 <span>ASSAULT</span></h3>
+            <p class="class-desc">均衡全能，突击步枪连射。</p>
+            <div class="stat-list">
+              <div class="stat-row"><span>生命</span><div class="stat-bar"><i style="--w:71%"></i></div><b>110</b></div>
+              <div class="stat-row"><span>火力</span><div class="stat-bar"><i style="--w:38%"></i></div><b>18</b></div>
+              <div class="stat-row"><span>机动</span><div class="stat-bar"><i style="--w:100%"></i></div><b>260</b></div>
+            </div>
+            <p class="class-trait"><span>特性</span>射速最快 · 每 0.18 秒一发</p>
+          </article>
+
+          <article class="class-card reveal" style="--accent:#859a84">
+            <div class="class-top">
+              <span class="class-icon" aria-hidden="true">🎯</span>
+              <span class="class-code">CLASS · 02</span>
+            </div>
+            <h3 class="class-name">狙击手 <span>SNIPER</span></h3>
+            <p class="class-desc">精准致命，子弹可穿透敌人。</p>
+            <div class="stat-list">
+              <div class="stat-row"><span>生命</span><div class="stat-bar"><i style="--w:55%"></i></div><b>85</b></div>
+              <div class="stat-row"><span>火力</span><div class="stat-bar"><i style="--w:100%"></i></div><b>48</b></div>
+              <div class="stat-row"><span>机动</span><div class="stat-bar"><i style="--w:90%"></i></div><b>235</b></div>
+            </div>
+            <p class="class-trait"><span>特性</span>穿透子弹 · 可连续命中 3 名敌人</p>
+          </article>
+
+          <article class="class-card reveal" style="--accent:#a27f68">
+            <div class="class-top">
+              <span class="class-icon" aria-hidden="true">🛡️</span>
+              <span class="class-code">CLASS · 03</span>
+            </div>
+            <h3 class="class-name">重装兵 <span>HEAVY</span></h3>
+            <p class="class-desc">钢铁意志，生命与火力兼备。</p>
+            <div class="stat-list">
+              <div class="stat-row"><span>生命</span><div class="stat-bar"><i style="--w:100%"></i></div><b>155</b></div>
+              <div class="stat-row"><span>火力</span><div class="stat-bar"><i style="--w:50%"></i></div><b>24</b></div>
+              <div class="stat-row"><span>机动</span><div class="stat-bar"><i style="--w:75%"></i></div><b>195</b></div>
+            </div>
+            <p class="class-trait"><span>特性</span>钢铁身躯 · 初始生命 155</p>
+          </article>
+
+          <article class="class-card reveal" style="--accent:#87aaa0">
+            <div class="class-top">
+              <span class="class-icon" aria-hidden="true">✚</span>
+              <span class="class-code">CLASS · 04</span>
+            </div>
+            <h3 class="class-name">医疗兵 <span>MEDIC</span></h3>
+            <p class="class-desc">战地急救，缓慢恢复生命。</p>
+            <div class="stat-list">
+              <div class="stat-row"><span>生命</span><div class="stat-bar"><i style="--w:65%"></i></div><b>100</b></div>
+              <div class="stat-row"><span>火力</span><div class="stat-bar"><i style="--w:33%"></i></div><b>16</b></div>
+              <div class="stat-row"><span>机动</span><div class="stat-bar"><i style="--w:96%"></i></div><b>250</b></div>
+            </div>
+            <p class="class-trait"><span>特性</span>战地急救 · 每 2.2 秒回复 2 点生命</p>
+          </article>
+        </div>
+
+        <p class="classes-note reveal">数值为初始属性：生命 = 初始血量，火力 = 单发伤害，机动 = 移动速度。所有兵种都可以再吃战地强化。</p>
+      </div>
+    </section>
+
+    <!-- 04 操作指南 -->
+    <section class="section" id="manual" aria-labelledby="manual-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-title-group">
+            <span class="section-index">04</span>
+            <h2 class="section-title" id="manual-title">操作指南 <small>FIELD MANUAL</small></h2>
+          </div>
+          <span class="section-aside">KEYBOARD + MOUSE + TOUCH</span>
+        </div>
+
+        <div class="manual-grid">
+          <article class="manual-card reveal">
+            <div class="keys"><kbd>A</kbd><kbd>D</kbd><span class="key-alt">或 ← →</span></div>
+            <h3>左右移动</h3>
+            <p>按住 A / D 移动，也可以使用方向键。</p>
+          </article>
+          <article class="manual-card reveal">
+            <div class="keys"><kbd>W</kbd><kbd class="kbd-wide">空格</kbd></div>
+            <h3>跳跃</h3>
+            <p>按 W、↑ 或空格键起跳，躲开地面火力。</p>
+          </article>
+          <article class="manual-card reveal">
+            <div class="keys"><kbd class="kbd-wide">鼠标</kbd><span class="key-plus">+</span><kbd class="kbd-wide">左键</kbd></div>
+            <h3>瞄准与开火</h3>
+            <p>移动鼠标瞄准，按住左键连续射击。</p>
+          </article>
+          <article class="manual-card reveal">
+            <div class="keys"><kbd class="kbd-wide">Shift</kbd></div>
+            <h3>翻滚闪避</h3>
+            <p>快速位移并获得短暂无敌，用来穿过弹幕。</p>
+          </article>
+          <article class="manual-card reveal">
+            <div class="keys"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></div>
+            <h3>选择强化</h3>
+            <p>每波结束后，按数字键三选一战地补给。</p>
+          </article>
+          <article class="manual-card reveal">
+            <div class="keys"><kbd class="kbd-wide">Enter</kbd></div>
+            <h3>开始行动</h3>
+            <p>在战场标题画面按 Enter，直接打开兵种选择。</p>
+          </article>
+        </div>
+
+        <p class="touch-note reveal">
+          <span class="touch-icon" aria-hidden="true">◀ ▲ ● ▶</span>
+          <span><b>手机 / 平板：</b>使用屏幕下方的 ◀ ▲ ● ▶ 按钮移动、跳跃和开火，点「全屏作战」体验更好。</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 结尾行动号召 -->
+    <section class="cta-section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div class="cta-copy">
+            <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>READY FOR DEPLOYMENT</p>
+            <h2 id="cta-title">防线告急，<span class="gold">等你出击。</span></h2>
+            <p>四种兵种已就位，十轮进攻即将开始。</p>
+          </div>
+          <a class="btn btn-primary btn-lg" href="#terminal" data-enter-game>返回作战终端 <span class="arrow" aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><span class="footer-mark" aria-hidden="true">✦</span> © <span id="year">2026</span> FRONTLINE COMMAND · CLASSIFIED</p>
+      <p class="footer-meta">38°14′ N &nbsp; 42°08′ E <span>·</span> 纯静态页面 · HTML / CSS / JS</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
